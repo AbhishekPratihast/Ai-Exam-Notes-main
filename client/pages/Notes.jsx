@@ -5,7 +5,7 @@ import { Sparkles, BookOpen, FileText, GraduationCap } from "lucide-react";
 import TopicForm from "../components/TopicForm";
 import Sidebar from "../components/Sidebar";
 import FinalResult from "../components/FinalResult";
-  
+   
 import HomeNavbar from "../components/HomeNavbar";
 import axios from "axios";
 import { serverUrl } from "../src/App";
