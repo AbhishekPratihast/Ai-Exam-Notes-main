@@ -8,7 +8,7 @@ import userRouter from "./routes/user.route.js";
 import notesRouter from "./routes/generate.route.js";
 import creditRouter from "./routes/credits.route.js";
 import { stripeWebhook } from "./controllers/credits.controller.js";
-   
+    
 // Load environment variables from .env file
 dotenv.config();
 
