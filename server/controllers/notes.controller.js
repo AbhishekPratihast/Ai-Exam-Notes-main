@@ -13,7 +13,7 @@ export const getMyNotes = async (req, res) => {
       .json({ message: `getCurrentUser notes error ${error}` });
   }
 };
- 
+  
 export const getSingleNotes = async (req, res) => {
   try {
     const notes = await Notes.findOne({ _id: req.params.id, user: req.userId });
