@@ -7,7 +7,7 @@ export const getMyNotes = async (req, res) => {
     });
     return res.status(200).json({ notes });
   } catch (error) {
-    console.error("Error fetching notes:", error);
+    console.error("Error fetching notes:", error); 
     return res
       .status(500)
       .json({ message: `getCurrentUser notes error ${error}` });
