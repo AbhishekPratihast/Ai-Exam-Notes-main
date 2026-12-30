@@ -2,7 +2,7 @@
 
 AI Exam Notes is an AI-powered learning platform that helps students generate structured, exam-oriented study notes using artificial intelligence. Students can enter a topic, select their class level and exam type, and generate personalized notes with explanations, key concepts, summaries, diagrams, charts, and practice questions.
 
-🚀 **Live Demo:**  https://ai-exam-notesclient-vb2s.onrender.com/auth
+🚀 **Live Demo:** https://ai-exam-notesclient-vb2s.onrender.com/auth
 
 ## 📸 Screenshots
 
